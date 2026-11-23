@@ -43,4 +43,26 @@ Beginner-level practical project developed for educational purposes.
 
 **Continuously learning and building practical IT skills.**   ## Project Screenshot
 
-![Cisco Packet Tracer Network Topology](Lan1.PNG)
+![Cisco Packet Tracer Network Topology](Lan1.PNG)                                                                            
+ Academic Background
+Gran Faculdade — Brazil
+Technology Degree in Information Security
+November 2026 – Present
+
+Currently pursuing a degree in Information Security, developing knowledge in:
+
+Cybersecurity Fundamentals
+
+Information Security
+
+Computer Networking
+
+Linux and Operating Systems
+
+Network Security
+
+Data Protection
+
+IT Infrastructure
+
+Career Focus: Cybersecurity, Information Security, Network Security, and IT Infrastructure.
